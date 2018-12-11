@@ -1,6 +1,8 @@
-Welcome to the shokuba_no_mondai_karuta wiki!
+# shokuba_no_mondai_karuta 
 
-Windows 10 の環境にて、「職場も問題かるた」をみんなと一緒に遊ぶためだけに作成。<br/>
+職場の問題かるたを、皆と一緒に遊ぶためだけに作成したWindowsアプリケーションです。<br/>
+動作検証環境：Windows10Proのみ<br/>
+
 ###  ■補足<br/>
 ・.NETFramework,Version=v4.6.1<br/>
 ・音楽再生には、WindowsAPIのmciSendStringを利用<br/>
